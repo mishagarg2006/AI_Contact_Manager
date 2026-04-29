@@ -1,5 +1,7 @@
 AI Contact Reminder
 
+Run the project with npm start from the project directory. 
+
 
 A lightweight contact management system that helps users prioritize professional relationships and decide who to reach out to.
 
@@ -54,3 +56,7 @@ If notes contain high-intent signals:
 “potential customer” → +50 equivalent via keyword logic
 
 Final Ranking Output decided by computing score for each contact, sorting in descending order, and returning top 3 scores. 
+
+
+Future Improvements:
+This project is intentionally minimal and built for speed. Given more time, I would evolve it into a more robust relationship intelligence tool with stronger UX, smarter ranking, and richer personalization. Currently, message generation is simulated using template-based text. This could be significantly improved by introducing a real LLM-based system. I would also implement a full search and filtering system where users can search by name, company, and role, and filter by relationship type, last contacted, and priority score ranges. I would also include a smarter ranking system that learns weights from user behavior (who they contact, response rates, etc). Similarly, I would add an analytics layer tracking who gets connected this most, who is ignored, and the effectivness of reccomendations. I would also add a mini timeline for each contact which shows the last message they sent, past notes, and an interaction history. 

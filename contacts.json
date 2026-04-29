@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sarah-chen",
+    "name": "Sarah Chen",
+    "email": "sarah@stripe.com",
+    "company": "Stripe",
+    "role": "Product Lead",
+    "lastContactedDate": "2026-01-10",
+    "relationshipType": "mentor",
+    "notes": "she helps with business plans"
+  },
+  {
+    "id": "jake-patel",
+    "name": "Jake Patel",
+    "email": "jake@google.com",
+    "company": "Google",
+    "role": "Software Engineer",
+    "lastContactedDate": "2026-03-01",
+    "relationshipType": "professional contact",
+    "notes": ""
+  },
+  {
+    "id": "trisha-rodriguez",
+    "name": "Trisha Rodriguez",
+    "email": "trisha@yc.com",
+    "company": "Y Combinator",
+    "role": "Investor",
+    "lastContactedDate": "2025-12-05",
+    "relationshipType": "investor",
+    "notes": "She is interested, but too early"
+  },
+  {
+    "id": "alex-johnson",
+    "name": "Alex Johnson",
+    "email": "alex@sproutsocial.com",
+    "company": "Sprout Social",
+    "role": "Partnerships Executive",
+    "lastContactedDate": "2026-02-13",
+    "relationshipType": "professional contact",
+    "notes": "potential customer"
+  }
+]

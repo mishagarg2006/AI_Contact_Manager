@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Profile</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<h1 id="name"></h1>
+
+<p><strong>Email:</strong> <span id="email"></span></p>
+<p><strong>Company:</strong> <span id="company"></span></p>
+<p><strong>Role:</strong> <span id="role"></span></p>
+<p><strong>Relationship:</strong> <span id="relationship"></span></p>
+<p><strong>Last Contacted:</strong> <span id="last"></span></p>
+<p><strong>Notes:</strong> <span id="notes"></span></p>
+
+<button id="updateBtn" onclick="enterEdit()">Update Contact</button>
+<button id="saveBtn" onclick="saveEdit()" style="display:none;">Save</button>
+<button id="cancelBtn" onclick="cancelEdit()" style="display:none;">Cancel</button>
+
+<hr>
+
+<!-- MESSAGE -->
+<h2>Generate Message</h2>
+
+<p><em>You can write short notes or full sentences — both work.</em></p>
+<textarea id="context" rows="3" cols="50" placeholder="Relationship context (e.g. mentor, investor)"></textarea>
+<textarea id="lastConv" rows="3" cols="50" placeholder="Last conversation (notes or sentences)"></textarea>
+<textarea id="purpose" rows="3" cols="50" placeholder="What do you want to reach out about?"></textarea>
+<br/>
+<button onclick="generate()">Generate</button>
+<pre id="message"></pre>
+
+<hr>
+
+<button onclick="goBack()">← Back</button>
+
+<script type="module" src="/js/contact.js"></script>
+
+
+</body>
+</html>

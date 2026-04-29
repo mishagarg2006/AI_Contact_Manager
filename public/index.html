@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Contact Manager</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<h1>AI Contact Manager</h1>
+
+<!-- ALL CONTACTS -->
+<div class="section">
+  <h2>All Contacts</h2>
+  <div id="contacts"></div>
+</div>
+
+<!-- ADD CONTACT -->
+<div class="section">
+    <h2>Add Contact</h2>
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <input id="company" placeholder="Company">
+    <input id="role" placeholder="Role">
+    <input id="relationshipType" placeholder="Relationship">
+    <button onclick="addContact()">Add</button>
+</div>
+
+<!-- RECOMMENDATIONS -->
+<div class="section">
+  <h2>Recommended to Reach Out</h2>
+  <div id="recommendations"></div>
+</div>
+
+<!-- PRIORITY -->
+<div class="section">
+  <h2>Top 3 Priority</h2>
+  <div id="ranking"></div>
+</div>
+
+<script type="module" src="/js/main.js"></script>
+
+
+</body>
+</html>
